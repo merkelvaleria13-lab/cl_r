@@ -1,0 +1,10 @@
+[general]
+name=Clip & Reproject
+qgisMinimumVersion=3.28
+description=Вырезка входных слоёв по объекту административного слоя
+version=2.0
+about=Выбирает объект адм. слоя по атрибуту, вырезает входные слои, перепроецирует и сохраняет.
+author=Меркель Валерия
+email=merkelvaleria13@gmail.com
+tracker=https://github.com/merkelvaleria13-lab/cl_r/issues
+repository=https://github.com/merkelvaleria13-lab/cl_r
